@@ -4,7 +4,7 @@ A curated list of TypeSafe Jev resources, SDKs, gateways, agents, MCP servers, a
 
 Jev returns typed probabilistic decisions for predefined questions.
 
-**Last verified:** 2026-11-19 · **Resources:** 561 · **Categories:** 11
+**Last verified:** 2026-11-23 · **Resources:** 567 · **Categories:** 11
 
 <!-- BEGIN GENERATED README RESOURCES -->
 ## Contents
@@ -28,6 +28,7 @@ Jev returns typed probabilistic decisions for predefined questions.
 - [TypeSafe AI](https://typesafe.ai/) - Official home for TypeSafe AI, System One Models, and Jev.
 - [TypeSafe Box Questions](https://docs.typesafe.ai/primitives/box) - Official reference for experimental Jev 1.14 Box questions that return a single image bounding box.
 - [TypeSafe Image Inputs](https://docs.typesafe.ai/images) - Official guide to experimental image inputs in Jev states, instructions, and criteria.
+- [TypeSafe Model Changelog](https://docs.typesafe.ai/changelog) - Official release notes for Jev model versions and changes to supported inputs and question types.
 - [TypeSafe System One API Reference](https://docs.typesafe.ai/api) - Official HTTP API reference for System One requests and responses.
 
 ## SDKs and API clients
@@ -388,6 +389,8 @@ Jev returns typed probabilistic decisions for predefined questions.
 - [JevQL](https://github.com/kylemclaren/jevql) - Semantic SQL for Postgres, powered by Jev.
 - [jgrep](https://github.com/keltokhy/jgrep) - grep, but the pattern is a description. Filters lines by meaning with TypeSafe's Jev decision model: ~200 ms and a thousandth of a cent per line.
 - [jsort](https://github.com/keltokhy/jsort) - CLI that orders lines by a plain-English dimension using pairwise Jev judgments.
+- [judge-jev](https://github.com/Mishkun/judge-jev) - Uses Jev through OpenRouter to classify Telegram messages and estimate the probability that a statement is true.
+- [Kiki Jev Decision Provider](https://github.com/X-T-E-R/kiki/blob/kiki/docs/en/configuration/providers.md) - Uses Jev through its System One provider to review permission requests and recommend which memories to retain.
 - [killmyidea](https://github.com/monteduro/killmyidea) - Describe your startup idea. Jev decides: kill it, fix it or ship it.
 - [LandPPT](https://github.com/sligter/LandPPT) - Presentation generator with an optional Jev decision model that scores slide content against candidate layouts.
 - [LDraw Nova](https://github.com/anteloc/ldraw-nova) - Uses Jev to rerank semantic search results for parts and reference models when agents build LDraw models.
@@ -491,6 +494,7 @@ Jev returns typed probabilistic decisions for predefined questions.
 ## Open-source Jev Alternatives
 
 - [Decider](https://github.com/mapika/decider) - One-pass typed decisions with calibrated probabilities (System One style model), fine-tuned from Qwen3.5-2B.
+- [decision-gem](https://github.com/tumikosha/decision-gem) - Runs a local Gemma model on Apple Silicon and returns Jev-style yes/no probabilities, choices, and scores.
 - [Jeff](https://github.com/logan-markewich/jeff) - A self-hosted drop-in replacement for TypeSafe's jev, powered by GliFormer.
 - [Jev Visual](https://github.com/hr98w/jev-visual) - Educational Jev-like visual inference project for Apple Silicon with a local UI, CLI, and HTTP API.
 - [Jevlike](https://github.com/vinnylarouge/jevlike) - Experimental model for selecting among dynamically supplied text options.
@@ -533,6 +537,7 @@ Jev returns typed probabilistic decisions for predefined questions.
 
 - [Buildkite MCP Jev Evaluator](https://github.com/buildkite/buildkite-mcp-server) - Uses Jev to grade Buildkite MCP evaluation results and report probabilities for grading categories.
 - [Cisco Skill Scanner System One Evaluations](https://github.com/cisco-ai-defense/skill-scanner) - Agent-skill security scanner with hosted Jev evaluation code and an optional advisory System One screen that leaves findings unchanged.
+- [Decision Drift](https://decisiondrift.dev/) - Tracks how often Jev and other decision models change their answers over time, on repeated requests, and after changes to prompts or option order.
 - [DeepEval TypeSafe integration](https://deepeval.com/integrations/models/typesafe-ai) - Experimental DeepEval integration routes supported metric verdicts, scores, and classifier labels to Jev.
 - [DeepSearcher Jev Stopping Evaluation](https://github.com/zilliztech/deep-searcher/tree/master/evaluation/jev_stopping) - Evaluation of Jev and DeepSeek stopping strategies for multi-hop question answering.
 - [DreamCoder Decision Guardrail Evaluation](https://github.com/GoDiao/dreamcoder) - Evaluation script that uses Jev through OpenRouter to score guardrail decisions and supports comparisons with other decision models.
@@ -569,6 +574,7 @@ Jev returns typed probabilistic decisions for predefined questions.
 - [Promptfoo TypeSafe Provider](https://github.com/promptfoo/promptfoo) - Jev provider for rubric grading, output classification, and testing typed questions against labeled examples.
 - [pytest-jev](https://github.com/allebee/pytest-jev) - Pytest plugin that uses Jev probabilities to assert semantic properties of application outputs.
 - [RAG-Fusion Jev Experiments](https://github.com/Raudaschl/rag-fusion/tree/master/experiments/jev-in-the-pipeline) - Retrieval experiments comparing Jev reranking, query routing, rewrite weighting, and evidence gating within RAG-Fusion.
+- [Raindrop Decision Model Evaluation](https://docs.raindrop.ai/blog/choosing-decision-models/) - Compares Jev with other decision models and language-model baselines on 1,005 questions and measures how answers change when the context is altered.
 - [S1CogBench](https://github.com/dengzhe-hou/S1CogBench) - Benchmarks Jev 1.14 and other models on cognitive experiments with fixed answer choices.
 - [SREGym Jev Review](https://github.com/SREGym/SREGym) - Site reliability benchmark environment with optional Jev review of diagnostic tests and agent submissions.
 - [Taifoon Jev Grader](https://github.com/taifoon-io/jev) - Agent-job grader that combines deterministic checks with Jev rubric judgments and produces verifiable receipts with optional on-chain records.
