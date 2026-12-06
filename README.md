@@ -4,7 +4,7 @@ A curated list of TypeSafe Jev resources, SDKs, gateways, agents, MCP servers, a
 
 Jev returns typed probabilistic decisions for predefined questions.
 
-**Last verified:** 2026-12-01 · **Resources:** 628 · **Categories:** 11
+**Last verified:** 2026-12-06 · **Resources:** 657 · **Categories:** 11
 
 <!-- BEGIN GENERATED README RESOURCES -->
 ## Contents
@@ -45,6 +45,7 @@ Jev returns typed probabilistic decisions for predefined questions.
 - [Effective Jev](https://github.com/stoopid-computers/effective-jev) - Independent EffectTS-based fork of the TypeSafe JavaScript and TypeScript SDK.
 - [Forem TypeSafe Decision Client](https://github.com/forem/forem) - Rails community platform with a Jev client for typed state evaluations, bounded retries, and circuit-breaker handling.
 - [Go Micro TypeSafe Decider](https://github.com/micro/go-micro) - Go decision provider that asks Jev named questions about text or structured state through the System One API.
+- [go-jev](https://github.com/mattn/go-jev) - Go SDK and Unix CLI that submit typed questions to Jev and return decisions with their probabilities.
 - [Goose TypeSafe Decision Provider](https://github.com/aaif-goose/goose) - Rust agent framework with a TypeSafe provider that sends structured decision requests to Jev.
 - [Happy Hacking Space Jev SDK](https://github.com/HappyHackingSpace/jev) - Provides a Go SDK, CLI, and MCP server for sending typed questions to Jev.
 - [Ingenimax Agent SDK Jev Router](https://github.com/Ingenimax/agent-sdk-go) - Go agent SDK with a typed Jev client and an agent router that returns an explicit error when decision confidence is below its threshold.
@@ -56,8 +57,11 @@ Jev returns typed probabilistic decisions for predefined questions.
 - [Jev Python Function Decorator](https://github.com/aaazzam/jev) - Python decorator that maps Pydantic return fields to Jev Choice, Score, and Noul questions.
 - [Jev Spring Boot Starter](https://github.com/danvega/jev-spring-boot-starter) - Spring Boot starter that configures a Java client for sending Choice, Score, and Noul questions to Jev.
 - [jev-reranker](https://github.com/hotchpotch/jev-reranker) - Python library that uses Jev to filter and rerank retrieved documents for a search query.
+- [jev4k](https://github.com/pambrose/jev4k) - Kotlin Multiplatform client and DSL that builds typed Jev questions, including image localization requests.
+- [Jevalyn](https://github.com/Ray-Hughes/jevalyn) - Ruby gem that uses Jev to make typed routing and guardrail decisions in Rails applications.
 - [jevclient](https://github.com/AboveColin/jevclient) - Async Python client for TypeSafe Jev. Typed questions in, probabilities and choices out, no prose to parse.
 - [jevfilter](https://github.com/damiensmith1/jevfilter) - Python content filtering with Jev topic checks, classifications, candidate-field selection, scores, and explicit review results.
+- [jevper](https://github.com/zhulinchng/jevper) - Python client that supports the Jev System One wire format and adds a separate interface for OpenAI-style decisions.
 - [kojev](https://github.com/ItisNoMatter/kojev) - Provides a Kotlin Multiplatform client that maps Jev choices back to application enums.
 - [LangChain4j TypeSafe Decision Model](https://github.com/langchain4j/langchain4j) - Java DecisionModel implementation for Jev with configurable System One endpoints and typed question responses.
 - [LiteLM](https://github.com/kennethwolters/litelm) - Offers a Python provider interface for sending System One decision requests to TypeSafe Jev.
@@ -73,13 +77,16 @@ Jev returns typed probabilistic decisions for predefined questions.
 - [OpenCode AI Evaluation API](https://github.com/anomalyco/opencode) - Experimental AI package interface for typed Jev choices, scores, and boolean evaluations through TypeSafe and gateway providers.
 - [Pipecat Jev Classifiers](https://github.com/pipecat-ai/pipecat) - Voice agent framework with a shared HTTP client for TypeSafe Jev classifiers and typed decision responses.
 - [PostHog TypeSafe Experimental Client](https://github.com/PostHog/posthog) - Internal typed Jev client for local experiments and self-hosted fallback, with transport rules that block TypeSafe requests from PostHog Cloud.
+- [python-jev](https://github.com/VianneyMI/python-jev) - Typed Python SDK that declares Jev questions as classes and returns answers as Python objects.
 - [ReqLLM Jev Evaluations](https://github.com/agentjido/req_llm) - Elixir library that evaluates typed Jev questions through TypeSafe or OpenRouter and preserves provider response metadata.
 - [Rig TypeSafe AI Integration](https://github.com/0xPlaygrounds/rig/tree/main/crates/rig-typesafeai) - Rust agent framework crate for TypeSafe Jev decisions.
 - [ruby decision model](https://github.com/obie/ruby_decision_model) - Ruby client for decision models such as Typesafe Jev.
 - [RubyLLM TypeSafe](https://github.com/kieranklaassen/ruby_llm-typesafe) - TypeSafe structured-output provider for RubyLLM 2.
 - [swift typesafe](https://github.com/ainame/swift-typesafe) - Unofficial Swift SDK for TypeSafe.
+- [swift-jev](https://github.com/d-date/swift-jev) - Swift library and CLI that send typed Jev questions from applications, scripts, and agents.
 - [System One](https://github.com/iamaamir/system-one) - Provider-neutral TypeScript runtime with a tested TypeSafe Jev adapter and a Pi extension.
 - [System One Adapter for Python](https://github.com/typesafe-ai/system-one-adapter-python) - Drop-in TypeSafeClient replacement backed by LLM APIs.
+- [System One for Apple Foundation Models](https://github.com/peterfriese/system-one-foundation-models) - Swift bridge that exposes hosted Jev decisions through Apple's Foundation Models interfaces.
 - [TypeSafe AI Java SDK](https://github.com/jamilxt/typesafe-ai-java) - Community-maintained Java SDK for Jev with a Kotlin DSL, Spring Boot starter, and Spring AI integration.
 - [TypeSafe AI Rust](https://github.com/gilljon/typesafe-ai-rs) - Independent async and blocking Rust SDK for the TypeSafe AI System One API.
 - [TypeSafe for Elixir](https://github.com/hfiguera/typesafe_ai) - An Elixir client for TypeSafe AI with typed responses and bounded concurrency.
@@ -206,6 +213,7 @@ Jev returns typed probabilistic decisions for predefined questions.
 - [Failproof AI](https://github.com/FailproofAI/failproofai) - Uses Jev to assess proposed agent tool calls against the user's request and the configured policy checks.
 - [fast dev compaction](https://github.com/leonaaardob/fast-dev-compaction) - Codex plugin: verbatim Jev-guided context restoration around session compaction. Port of tamaratran/fast-jev-compaction to Codex lifecycle hooks.
 - [fast-jev-compaction](https://github.com/tamaratran/fast-jev-compaction) - Claude Code plugin that replaces the compaction summary with Jev decisions: every tool call and result is scored in one fast request, stale ones are dropped or truncated, everything kept stays verbatim.
+- [Foreverworks TypeSafe MCP Server](https://github.com/foreverworks/mcps/tree/main/servers/typesafe) - MCP server that submits yes-or-no, choice, and score questions to Jev for one record or batches of records.
 - [fx](https://github.com/vercel-labs/fx) - Offers a Jev-backed reviewer that evaluates coding-agent tool requests against the configured permission policy.
 - [GBrain Jev Decisions](https://github.com/garrytan/gbrain) - Knowledge workspace with Jev judgments for memory workflows and an optional relevance-scoring search reranker.
 - [golla-jev](https://github.com/fivetaku/golla-jev) - Coding agent plugin that turns repetitive office decisions into typed Jev questions and provides a runner and benchmark.
@@ -271,6 +279,8 @@ Jev returns typed probabilistic decisions for predefined questions.
 - [nWave](https://github.com/nWave-ai/nWave) - Uses Jev in its coding workflows to answer bounded review questions under a project-level permission setting.
 - [Oh My ClaudeCode Jev Judgments](https://github.com/Yeachan-Heo/oh-my-claudecode) - Claude Code orchestration plugin with opt-in Jev judgments for skill triggers, model tiers, and loop progress.
 - [Oh My Pi](https://github.com/can1357/oh-my-pi) - Coding agent with a native Jev judgment backend for typed questions and batch classification of files, logs, and other items.
+- [OMP Diátaxis Jevify](https://github.com/ericjuta/omp-diataxis-jevify) - Oh My Pi plugin that uses Jev rubrics to classify documentation and review claims against source code.
+- [OMP Jevify](https://github.com/ericjuta/omp-jevify) - Oh My Pi plugin that organizes source evidence and uses Jev for optional batch classification against a fixed rubric.
 - [Open SWE](https://github.com/langchain-ai/open-swe) - Uses Jev to route eligible tasks to code models and detect explicit model requests in Slack and dashboard threads.
 - [OpenClaw TypeSafe Extension](https://github.com/openclaw/openclaw/tree/main/extensions/typesafe) - OpenClaw extension for typed decisions through TypeSafe's Jev API.
 - [OpenCompany Jev Classifier](https://github.com/zeenie-ai/OpenCompany) - Agent workflow platform that uses Jev to classify inputs, triage events, review results, and locate mobile UI elements.
@@ -294,6 +304,7 @@ Jev returns typed probabilistic decisions for predefined questions.
 - [RTK Jev Pipeline Conditions](https://github.com/rtk-ai/rtk) - Command-line toolkit with configurable Jev classifiers for typed pipeline conditions and confidence thresholds.
 - [save-token-jev-clean](https://github.com/IAmUnbounded/save-token-jev-clean) - Cross-agent context-compaction plugins that use Jev to retain, bound, or drop tool results.
 - [Sebastian Bugal Jev Plugin](https://github.com/sebastianbugal/jev) - Claude Code plugin that translates decision requests into typed Jev questions through OpenRouter.
+- [SLOPGAP](https://github.com/OptikToolsGit/SLOPGAP) - Agent monitoring tool that uses Jev to flag task drift in Claude Code conversations and tool activity.
 - [Supercov](https://github.com/supercorp-ai/supercov) - Supercov tells your coding agent what to fix and what to test with Jev-based code-quality scoring.
 - [Switch](https://github.com/osolmaz/switch) - Runs finite workflows in which Jev selects the next action from options the harness defines.
 - [System 1 MCP](https://pypi.org/project/system1-mcp/) - MCP server that exposes Jev-powered guard, judge, verify, and score tools for AI agents.
@@ -302,6 +313,7 @@ Jev returns typed probabilistic decisions for predefined questions.
 - [System1 Agents](https://github.com/ThinkFlowLab/system1-agents) - Agent library that delegates bounded choices to Jev and compares its decisions with those of a chat model.
 - [TencentDB Agent Memory Jev Provider](https://github.com/TencentCloud/TencentDB-Agent-Memory) - Agent memory system with a Jev decision provider that evaluates named choice questions about shared state.
 - [ThoughtDAG Jev Recall](https://github.com/chenxiachan/thoughtdag) - Context workspace with an optional Jev layer that identifies topics and ranks relevant excerpts from earlier agent sessions.
+- [TokenCrunch](https://github.com/eyaltoledano/tokencrunch) - Context manager for Claude Code and Antigravity that can use Jev to rank and trim tool output while preserving selected text verbatim.
 - [treg Jev Memory](https://github.com/superdesigndev/treg/tree/main/examples/claude-code-mods/jev-memory) - Claude Code mod that uses Jev through treg to identify lasting preferences in prompts and save them for later sessions.
 - [TypeSafe Agent Skills](https://github.com/typesafe-ai/skills) - Agent skills for building with TypeSafe's System One API.
 - [typesafe-mcp](https://github.com/itsmostafa/typesafe-mcp) - mcp connector to give your AI agent direct access to typesafe ai's jev model.
@@ -333,6 +345,7 @@ Jev returns typed probabilistic decisions for predefined questions.
 - [jev-recruiter](https://github.com/skeptrunedev/jev-recruiter) - Local recruiting workspace where Jev screens visible LinkedIn profiles against a hiring brief.
 - [jev-use](https://github.com/savka777/jev-use) - macOS voice and typed computer-use harness that selects actions from the Accessibility tree with Jev.
 - [jev-voice](https://github.com/kevinbadi/jev-voice) - macOS voice-control app that uses Whisper and one TypeSafe Jev call per command.
+- [JevDuo](https://github.com/SpatialAgentLab/JevDuo) - Computer-use harness that uses Jev as a fast policy for GUI actions alongside a slower orchestration model.
 - [jevnav](https://github.com/dtduc-git/jevnav) - Browser automation layer that uses Jev to select page elements, gates uncertain actions, and records traces for offline replay.
 - [JiuwenSwarm Browser Jev Settings](https://github.com/openJiuwen-ai/jiuwenswarm) - Browser agent configuration for Jev decisions through TypeSafe, OpenRouter, or a custom compatible service.
 - [macOS Computer Use Kit Jev Guards](https://github.com/Sur-Cai/macos-computer-use-kit) - macOS MCP server and CLI with optional Jev judgments for semantic guardrails before irreversible actions.
@@ -351,6 +364,7 @@ Jev returns typed probabilistic decisions for predefined questions.
 - [AI Agents Stock Jev Integration](https://github.com/oficcejo/aiagents-stock) - Stock analysis application with optional Jev questions for ratings, risk, sentiment, and rubric scores, plus a text-model fallback.
 - [AI Hedge Fund](https://github.com/virattt/ai-hedge-fund) - Open-source AI hedge fund framework with a TypeSafe Jev provider for investor agents.
 - [AIAvatarKit Jev Turn Gates](https://github.com/uezo/aiavatarkit) - Voice agent toolkit with Jev gates for conversational turn completion and turn taking.
+- [AIStock](https://github.com/EthanAlgoX/AIStock) - Trading simulator that can use Jev to select buy, sell, or hold and return probabilities and confidence.
 - [AIV Integrity Gate](https://github.com/vaquarkhan/aiv-integrity-gate) - Adds optional Jev judgments about pull request changes alongside deterministic checks.
 - [Astra and JEV Minecraft agent](https://github.com/rmalde/minecraft-agent) - Minecraft agent that uses Astra for planning and JEV for bounded player-action selection.
 - [AutoRAG Jev Decisions](https://github.com/Marker-Inc-Korea/AutoRAG) - Search agent that uses Jev to route queries, check answer completeness, and expose typed judgment tools.
@@ -408,8 +422,10 @@ Jev returns typed probabilistic decisions for predefined questions.
 - [jev skip](https://github.com/valentynkit/jev-skip) - YouTube sponsor skipper that reads the captions and decides at watch time: a probability heatmap on the seek bar, no crowd database.
 - [Jev Social](https://github.com/socai-io/jev-social) - Jev-powered Instagram, TikTok, and LinkedIn research: typed routing, real browser evidence, streamed post cards, video capture, and cited socai reports.
 - [Jev Trade](https://github.com/aowang-ai/jev-trade) - Live Jev trader on Hyperliquid.
+- [Jev Unix Client](https://github.com/stefafafan/jev) - Go command-line client that sends typed Jev questions through TypeSafe, Cloudflare Workers AI, or Vercel AI Gateway.
 - [Jev X Sentiment Analysis](https://github.com/brainstormity/Jev-X-Sentiment-Analysis) - Crypto market intelligence terminal that combines X sentiment, market data, and Jev decisions.
 - [jev-align](https://github.com/sutro-sh/jev-align) - Experimental CLI for improving AI Functions with human labels, uncertain examples, and GEPA.
+- [Jev-Interaction](https://github.com/native-bond-lab/Jev-Interaction) - Full-duplex voice interaction framework that uses Jev to decide when to speak, wait, yield, or acknowledge the speaker.
 - [jev-job-search](https://github.com/qbeka/jev-job-search) - Uses Jev to assess job fit and select answers for application fields, with submission subject to user approval.
 - [Jev-Mem](https://github.com/libingzheren/Jev-Mem) - Agent memory system that uses Jev to organize memories and route, score, and stop retrieval operations.
 - [jev-preview](https://github.com/ArkadyBuryakov/jev-preview) - Keyboard-driven terminal UI for composing TypeSafe Jev requests and viewing probability responses.
@@ -421,6 +437,7 @@ Jev returns typed probabilistic decisions for predefined questions.
 - [Jevbox](https://github.com/extend-hq/jevbox) - Document library with Jev judgments for evidence usefulness and document search.
 - [jevcache](https://github.com/hyperspaceai/jevcache) - Local decision cache for Jev-class models with deterministic replay and redacted state fingerprints.
 - [JevCal](https://github.com/abhixhek/jevcal) - Stop guessing confidence thresholds: calibrate, threshold, and drift-check typed decision models (TypeSafe Jev) against an LLM teacher.
+- [jevctl](https://github.com/Nasrallah-AL/jev-cli) - Command-line tool that applies Jev decisions to piped input, files, and CI checks.
 - [Jevgrep by dzhng](https://github.com/dzhng/jevgrep) - Code search CLI that uses Jev to judge folder, file, and declaration relevance and return source excerpts to coding agents.
 - [Jeview](https://github.com/andududu/jeview) - Local proxy and visualizer that forwards requests to Jev and displays typed answers, latency, and usage.
 - [Jevinik](https://github.com/unicodeveloper/jevocks) - Stock decision terminal that combines live market evidence with Jev probability estimates.
@@ -441,6 +458,7 @@ Jev returns typed probabilistic decisions for predefined questions.
 - [llm-git Typed Judgments](https://github.com/can1357/llm-git) - Git commit assistant that uses Jev to classify diff hunks, group related changes, and identify user-facing changelog entries.
 - [MacBrow](https://github.com/timpratim/macbrow) - macOS assistant that uses Jev to route requests to tools, select arguments, and check confirmations.
 - [Math-To-Manim](https://github.com/HarleyCoops/Math-To-Manim) - Math and physics animation pipeline that uses TypeSafe Jev to review staged explanation, equation, and code checkpoints.
+- [MinusPod](https://github.com/ttlequals0/MinusPod) - Self-hosted podcast server that can use Jev to classify ad segments in transcripts.
 - [NeuroSploit](https://github.com/JoasASantos/NeuroSploit) - Security testing framework that uses Jev to adjudicate vulnerability evidence and flag uncertain findings for review.
 - [Nuclei Jev Semantic Matcher](https://github.com/projectdiscovery/nuclei) - Vulnerability scanner with a Jev provider for native semantic judgments in template matchers.
 - [Obsidian Wiki Decision Layer](https://github.com/Ar9av/obsidian-wiki) - Obsidian wiki toolkit with an optional Jev layer that checks page relevance, triages sources, and flags potential contradictions.
@@ -511,6 +529,7 @@ Jev returns typed probabilistic decisions for predefined questions.
 - [DeepOpen](https://github.com/deepopen-com/deepopen) - DeepOpen is an independent multilingual System One decision engine with reproducible evaluation code.
 - [djev-run](https://github.com/taeold/djev-run) - Independent Cloud Run deployment for DiffusionGemma-Jev with a System One endpoint and browser game examples.
 - [ExecuTorch System One Interface](https://github.com/pytorch/executorch) - Independent C++ structured decision interface and model examples with TypeSafe-style Choice, Noul, and Score answers.
+- [Flide](https://github.com/OmniJev/Flide) - Inference engine that serves independent Jev-style decision models through the System One API and reuses shared state across questions.
 - [FluidUse Decision Models](https://github.com/FluidInference/FluidUse) - Independent Swift and Core ML runtime for open Jev-style decision models, including text and image questions.
 - [GLaDOS Jev-Style Routing](https://github.com/dnhkng/GLaDOS) - Independent Jev-style voice router that scores predefined actions with a local conversation model through llama.cpp.
 - [hunch](https://github.com/undrgrnd-labs/hunch) - An independent System One server that learns typed decision tasks from a teacher model such as Jev.
@@ -518,6 +537,7 @@ Jev returns typed probabilistic decisions for predefined questions.
 - [Jeeves](https://github.com/PostHog/jeeves) - Independent Jev-style decision model with conditional reasoning, a Jev-compatible API, training code, and public datasets.
 - [Jeff](https://github.com/firelex/jeff) - Independent local decision models with a Jev-compatible API for typed choices, scores, and yes/no probabilities.
 - [JevAny](https://github.com/SimpleJev/JevAny) - Provides training, evaluation, and serving tools for independent System One decision models built on language and multimodal backbones.
+- [Jeveration](https://github.com/Carol-lyh/Jeveration) - Independent System One research implementation that predicts image tokens jointly for image generation, editing, and dense prediction.
 - [KISS Translator Local Decisions](https://github.com/fishjar/kiss-translator) - Translation extension with an independent local Laya decision engine for typed questions through WebGPU or WASM.
 - [Laya for Node.js](https://github.com/receptron/laya) - Independent Node.js runtime for Laya decision models with ONNX inference and a Jev-compatible typed question and answer interface.
 - [llama.cpp System One Server](https://github.com/ggml-org/llama.cpp) - Independent local inference server with a TypeSafe-compatible System One endpoint for open decision models.
@@ -545,14 +565,16 @@ Jev returns typed probabilistic decisions for predefined questions.
 
 ## Open-source Jev Alternatives
 
+- [AgentJev](https://github.com/malevrigns/agent-jev) - Independent Qwen3-based System One model that returns probabilities for choices, yes-or-no questions, and rubric scores.
 - [Decider](https://github.com/mapika/decider) - One-pass typed decisions with calibrated probabilities (System One style model), fine-tuned from Qwen3.5-2B.
 - [decision-gem](https://github.com/tumikosha/decision-gem) - Runs a local Gemma model on Apple Silicon and returns Jev-style yes/no probabilities, choices, and scores.
 - [Imajev](https://github.com/mohit67890/imajev) - Provides open-weight Jev-style models for typed decisions over text and images.
 - [Jeff](https://github.com/logan-markewich/jeff) - A self-hosted drop-in replacement for TypeSafe's jev, powered by GliFormer.
 - [Jev Visual](https://github.com/hr98w/jev-visual) - Educational Jev-like visual inference project for Apple Silicon with a local UI, CLI, and HTTP API.
+- [Jeva](https://github.com/LiQiiiii/Jeva) - Independent System One model that reuses encoded options to answer multiple-choice, yes-or-no, and rubric questions.
 - [Jevlike](https://github.com/vinnylarouge/jevlike) - Experimental model for selecting among dynamically supplied text options.
 - [jevmlx](https://github.com/bnsd55/jevmlx) - Jev-style parallel constrained decisions for any MLX model on Apple Silicon. Typed, schema-valid JSON in one forward pass.
-- [JevOS](https://github.com/feder-cr/jev) - JevOS runs local yes/no decision inference and exposes a Jev-compatible endpoint for Noul requests.
+- [JevOS](https://github.com/feder-cr/jev) - Independent CPU runtime that serves yes-or-no, multiple-choice, and score questions through a Jev-compatible System One endpoint.
 - [KaLM-Jev](https://github.com/KaLM-Embedding/KaLM-Jev) - Local Choice, Score, and Noul service built on KaLM-Reranker-V1-R2 with a Jev-compatible System One endpoint.
 - [Kev](https://github.com/jaredpalmer/kev) - tiny Jev-like model built on top of Qwen2.5-0.5B you can train and run on your MacBook.
 - [Laya](https://github.com/NandhaKishorM/laya) - Laya evaluates typed questions (`choice`, `score`, `noul`) over any state (text, email, ticket or JSON document) in **a single forward pass** — 33 ms for one question, 7.2 ms/question batched, measured on a T4. No text generation, so nothing to parse and nothing to hallucinate.
@@ -561,6 +583,7 @@ Jev returns typed probabilistic decisions for predefined questions.
 - [LitJev](https://github.com/zhengxuyu/litjev) - Turn any off-the-shelf LLM into a Jev -like decision layer.
 - [LLM2Jev](https://github.com/Yinsongxu/LLM2Jev) - Independent local model adapter that returns Jev-style Choice, Score, and Noul decisions.
 - [LocalJev](https://github.com/githubnext/localjev) - Local Jev-compatible API server backed by DiffusionGemma.
+- [MedJev](https://github.com/zfkarl/MedJev) - Independent research model that scores supplied answer options for medical image questions.
 - [mini-Jev](https://github.com/r-ms/mini-jev) - Preregistered Qwen3-4B experiment that reads option-letter logits for Jev-style typed decisions.
 - [NanoJev](https://github.com/TianyuCodings/NanoJev) - A nano replica of Jev: parallel decisions, dynamic candidates, and an end-to-end training pipeline.
 - [Ollaya](https://github.com/ollaya-dev/ollaya) - Ollaya serves local decision models through TypeSafe-compatible API and MCP endpoints for agent clients.
@@ -580,16 +603,19 @@ Jev returns typed probabilistic decisions for predefined questions.
 - [SemIf](https://github.com/TheoLeeCJ/SemIf-OpenJev) - Semantic ifs from open models, on a 3090 at home. Independent; not affiliated with Jev or TypeSafe.
 - [Simple Jev](https://github.com/featherless-ai/simple-jev) - Turn any open model into a classifier/jev endpoint.
 - [StartLux Decision](https://github.com/StartLuxLabs/StartLux-Decision) - Independent open decision models and inference server with typed question probabilities and a System One-compatible API.
+- [Strands Decider](https://github.com/strands-labs/strands-decider) - Independent open-weight System One model for agent workflows that selects from supplied options or scores against a rubric.
 - [System One](https://github.com/sgoedecke/system-one) - Experimental local classifier that applies a System One-style single-pass decision interface to open models.
 - [System One, open](https://github.com/mithalouni/system-one-open) - Open Gemma-based Jev replica with typed, calibrated decisions and a one-pass local API.
 - [typesafe-local](https://github.com/aabolfazl/typesafe-local) - Local open-model experiment that returns probability distributions for typed questions without an API key.
 - [Verdict-open-jev](https://github.com/Heman10x-NGU/Verdict-open-jev) - Open ModernBERT decision model with calibrated uncertainty, benchmark audits, and a WebGPU playground.
+- [VideoJev](https://github.com/MCG-NJU/VideoJev) - Independent System One model that scores candidate time spans and answers for temporal grounding and multiple-choice video questions.
 - [Von](https://github.com/wfzyx/von) - Open non-autoregressive System One decision model with calibrated discrete and ordinal inference.
 
 ## Benchmarks and evaluations
 
 - [Buildkite MCP Jev Evaluator](https://github.com/buildkite/buildkite-mcp-server) - Uses Jev to grade Buildkite MCP evaluation results and report probabilities for grading categories.
 - [Cisco Skill Scanner System One Evaluations](https://github.com/cisco-ai-defense/skill-scanner) - Agent-skill security scanner with hosted Jev evaluation code and an optional advisory System One screen that leaves findings unchanged.
+- [Decision Arena](https://github.com/MatinSenPai/decision-arena) - Benchmark harness that compares Jev, other decision models, and chat models on the same questions for accuracy, latency, and cost.
 - [Decision Drift](https://decisiondrift.dev/) - Tracks how often Jev and other decision models change their answers over time, on repeated requests, and after changes to prompts or option order.
 - [Decision Models for GitHub Actions Workflow Smells](https://arxiv.org/abs/2611.31421) - Evaluates Jev 1.13 against manually labeled GitHub Actions workflows to measure how reliably it detects configuration smells.
 - [DeepEval TypeSafe integration](https://deepeval.com/integrations/models/typesafe-ai) - Experimental DeepEval integration routes supported metric verdicts, scores, and classifier labels to Jev.
@@ -615,6 +641,7 @@ Jev returns typed probabilistic decisions for predefined questions.
 - [Jev versus Open Models for Documents](https://github.com/run-llama/jev_vs_oss) - Notebook and document-processing tools that compare hosted Jev with open decision models and specialized document baselines.
 - [jev-agent-failure-benchmark](https://github.com/TokenTrim/jev-agent-failure-benchmark) - Benchmarking Jev (Typesafe.ai) against a strong LLM on the Who&When Pro agent-failure-attribution benchmark (text subset).
 - [jev-alpha-bench](https://github.com/Gaurav-Gosain/jev-alpha-bench) - Evaluation of Jev on financial-news and price-candle signals with reproducible event-level results.
+- [Jev-BAH](https://github.com/samsonliu11/Jev-BAH) - Evaluates when reranking skill candidates with Jev improves retrieval enough to justify an extra model call.
 - [jev-code-review-benchmark](https://github.com/gemanor/jev-code-review-benchmark) - Reproducible benchmark comparing Jev, Gemini Flash, and Claude Fable on Python code-review rules.
 - [jev-measured](https://github.com/WallerChen/jev-measured) - Reproducible measurements of Jev API cost, latency, raw output, and accuracy across eight use cases.
 - [jev-rerank-bench](https://github.com/anessbelbati/jev-rerank-bench) - Can a decision model beat dedicated rerankers? TypeSafe Jev vs Cohere Rerank 4 vs ZeroEntropy zerank-2 vs a chat-model baseline: 14 datasets, every raw API response, bootstrap ranges on every gap.
@@ -635,6 +662,7 @@ Jev returns typed probabilistic decisions for predefined questions.
 - [S1CogBench](https://github.com/dengzhe-hou/S1CogBench) - Benchmarks Jev 1.14 and other models on cognitive experiments with fixed answer choices.
 - [SREGym Jev Review](https://github.com/SREGym/SREGym) - Site reliability benchmark environment with optional Jev review of diagnostic tests and agent submissions.
 - [Taifoon Jev Grader](https://github.com/taifoon-io/jev) - Agent-job grader that combines deterministic checks with Jev rubric judgments and produces verifiable receipts with optional on-chain records.
+- [Text Classification with Jev](https://github.com/abhydesai/jev-text-classification) - Compares Jev through OpenRouter with chat models and fine-tuned DistilBERT on IMDB, AG News, and Banking77.
 - [Typed Evals](https://github.com/TrustifAI/typed_evals) - Python package and CLI for evaluating LLM, RAG, and agent outputs with Jev, optional calibration, and tool guards.
 - [TypeSafe AI Benchmark](https://github.com/iammrduncan/typesafe-ai-benchmark) - This is a LLM Gateway that mimics typesafe ai structured output. Like an imposter Jev.
 - [TypeSafe Workflow Evals](https://evals.typesafe.ai/) - Official workflow evaluations for Jev decision tasks.
@@ -658,6 +686,7 @@ Jev returns typed probabilistic decisions for predefined questions.
 - [Jev Fault Diagnosis Demo](https://github.com/meddle-connect/jev-fault-diagnosis-poc) - Asks Jev to classify likely compressor faults during a replay of equipment telemetry.
 - [Jev for Engineers](https://github.com/Foadsf/jev-for-engineers) - Eight minimal working examples of TypeSafe's Jev (a System One model) applied to mechanical and electrical engineering: CAD/CAE/CAM routing, FEM result triage, DFM screening, BOM alignment, hallucination-proof extraction. Zero dependencies.
 - [Jev playground](https://github.com/shivanathd/jev-playground) - Public BYOK playground demonstrating Jev decisions for agent gates, routing, review, and operator workflows.
+- [Jev Showcase](https://github.com/cobusgreyling/Jev) - Runnable examples of Jev question batching, confidence thresholds, and typed decisions, with fixtures and an optional live mode.
 - [Jev use cases](https://github.com/kenhuangus/jev-usecases) - Runnable Jev use-case harnesses that demonstrate typed decisions for software workflows.
 - [json-render](https://github.com/vercel-labs/json-render) - Experimental Jev composition for choosing UI specifications from predefined components.
 - [LangChain System One Models Lesson](https://github.com/emarco177/langchain-course/tree/project/system-one-models) - LangChain lesson with Jev middleware for model selection and tool-call risk checks.
