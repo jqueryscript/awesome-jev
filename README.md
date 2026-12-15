@@ -225,6 +225,7 @@ Jev returns typed probabilistic decisions for predefined questions.
 - [fast-jev-compaction](https://github.com/tamaratran/fast-jev-compaction) - Claude Code plugin that replaces the compaction summary with Jev decisions: every tool call and result is scored in one fast request, stale ones are dropped or truncated, everything kept stays verbatim.
 - [Foreverworks TypeSafe MCP Server](https://github.com/foreverworks/mcps/tree/main/servers/typesafe) - MCP server that submits yes-or-no, choice, and score questions to Jev for one record or batches of records.
 - [fx](https://github.com/vercel-labs/fx) - Offers a Jev-backed reviewer that evaluates coding-agent tool requests against the configured permission policy.
+- [Gatekeeper](https://github.com/Gldywn/gatekeeper) - The database harness for AI agents. An agent proposes SQL, a person approves it, and Auto mode uses Jev as a classifier to run eligible PostgreSQL reads without a click. Stop gambling with your production database.
 - [GBrain Jev Decisions](https://github.com/garrytan/gbrain) - Knowledge workspace with Jev judgments for memory workflows and an optional relevance-scoring search reranker.
 - [golla-jev](https://github.com/fivetaku/golla-jev) - Coding agent plugin that turns repetitive office decisions into typed Jev questions and provides a runner and benchmark.
 - [gptr](https://github.com/Broccolito/gptr) - Uses Jev for typed decisions over R data, including classifying research abstracts.
